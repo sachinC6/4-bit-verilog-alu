@@ -48,19 +48,28 @@ The ALU performs basic arithmetic and logical operations based on a 3-bit select
 └── LICENSE
 ```
 
+
 ## Verification
-The design is verified using a Verilog testbench.
 
-Test cases include:
-- Addition
-- Subtraction
-- AND
-- OR
-- XOR
-- Zero flag
-- Addition overflow
+The ALU design was simulated using Icarus Verilog 12.0 on EDA Playground.
 
-Simulation results will be documented after running all test cases.
+### Test Cases
+
+| Test Case | Status |
+|---|---|
+| Addition | PASS |
+| Subtraction | PASS |
+| AND | PASS |
+| OR | PASS |
+| XOR | PASS |
+| Zero Flag | PASS |
+| Addition Overflow | PASS |
+
+**Simulation Result: ALL TESTS PASSED**
+
+### Waveform
+
+![4-bit ALU Simulation Waveform](alu_waveform.png)
 
 ## Learning Outcomes
 - Understanding combinational logic design
