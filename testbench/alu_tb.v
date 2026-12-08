@@ -21,6 +21,8 @@ alu uut (
 );
 
 initial begin
+
+    // Generate waveform
     $dumpfile("alu.vcd");
     $dumpvars(0, alu_tb);
 
@@ -79,6 +81,15 @@ initial begin
         errors = errors + 1;
     end else
         $display("PASS: Zero flag");
+
+    // Test 7: Addition Overflow
+    A = 4'd15; B = 4'd1; sel = 3'b000;
+    #10;
+    if (result !== 4'd0 || carry !== 1'b1) begin
+        $display("FAIL: Addition Overflow");
+        errors = errors + 1;
+    end else
+        $display("PASS: Addition Overflow");
 
     // Final result
     if (errors == 0)
