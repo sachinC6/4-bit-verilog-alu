@@ -126,8 +126,7 @@ Through this project, I gained practical exposure to:
 ## Author
 
 **Sachin Chandra**
-
-B.Tech – Electronics Engineering (VLSI Design & Technology)
+EC (VLSI Design & Technology)
 
 GitHub: [sachinC6](https://github.com/sachinC6)
 
