@@ -58,6 +58,12 @@ Simulator: Icarus Verilog.
 - No borrow or signed overflow flag
 - Not yet synthesised or tested on an FPGA
 
+## Related project
+
+[rtl-to-gdsii-flow](https://github.com/sachinC6/rtl-to-gdsii-flow) takes a
+4-bit ALU from Verilog to GDSII on SKY130. It is a separate, registered design
+with a different operation set (it adds NOT and shifts, and a borrow flag).
+
 ## Author
 
 Sachin Chandra, EC (VLSI Design & Technology)
